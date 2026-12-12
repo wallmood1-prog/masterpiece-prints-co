@@ -7,3 +7,4 @@
 | 2026-12-12 | Analisi del catalogo con Tier S/A/B/C su 53 opere | Prioritizzare migrazione e lancio | §7 del Master | ⚠️ Domanda e SEO dai dati; altri punteggi sono giudizi esperti |
 | 2026-12-12 | Creazione del Master Business Operating System | Continuità tra le sessioni | `docs/MASTER_BUSINESS_OS.md` | ✅ |
 | — | **Nessuna modifica** a store, prodotti, prezzi, tema o social | Il mandato richiede l'approvazione | — | ✅ |
+| 2026-12-12 | Sessione 2: verifica stato di pubblicazione (dominio, SSL, profili di spedizione, sconti, canali, riferimenti a Gallerivm) | Richiesta di report prima del go-live | `docs/audit/STATO_PUBBLICAZIONE_2026-12-12.md` | ✅ In sola lettura, nessuna modifica allo store |
