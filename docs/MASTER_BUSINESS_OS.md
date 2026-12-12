@@ -260,3 +260,9 @@ Vedi la roadmap in `docs/audit/AUDIT_2026-12-12.md` e il registro modifiche in `
 | 2026-12-12 | Formati in base alle proporzioni dell'opera, non 30×40 / 50×70 / 50×100 fissi | Evitare tagli alla composizione | Proposta → da confermare |
 | 2026-12-12 | laGALLERIA unico brand, Gallerivm congelato | Lo store reale è laGALLERIA; Gallerivm ha checkout e sicurezza rotti | Proposta → da confermare |
 | 2026-12-12 | Nessuna spesa ads prima del go-live verificato | 0 ordini, conversione sconosciuta | Proposta |
+| 2026-12-12 | **Go-live (vendite) bloccato finché non c'è la Partita IVA** | L'utente intende aprirla solo dopo 5.000 €. La soglia di 5.000 € vale per il lavoro autonomo occasionale, non per un e-commerce che vende in modo abituale | Bloccante → in attesa del commercialista |
+
+## 12. Punto di pareggio fiscale (forfettario 5%, piano prezzi B)
+- Costi fissi a zero vendite: circa 408 €/mese (INPS minimo circa 372 € + Shopify circa 36 €) [S]. Con la riduzione INPS del 35%: circa 278 €/mese.
+- Pareggio: **circa 18 ordini/mese** (circa 12 con la riduzione INPS del 35%).
+- Da verificare con il commercialista: obbligo di iscrizione INPS commercianti se l'utente ha già un lavoro dipendente; requisiti per l'aliquota al 5%; obblighi di apertura (Registro Imprese/REA, SCIA al Comune per il commercio elettronico).
