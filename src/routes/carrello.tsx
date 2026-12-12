@@ -5,7 +5,8 @@ import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { useCart } from "@/lib/cart";
-import { artworkImage, formatPrice } from "@/lib/products";
+import { artworkImage, formatPrice } from "@/lib/catalog";
+import { createCheckoutUrl, isCheckoutConfigured } from "@/lib/checkout";
 
 export const Route = createFileRoute("/carrello")({
   head: () => ({
@@ -20,18 +21,31 @@ export const Route = createFileRoute("/carrello")({
 function CartPage() {
   const { items, updateQty, removeItem, subtotal, clear } = useCart();
   const [coupon, setCoupon] = useState("");
-  const [discount, setDiscount] = useState(0);
+  const [appliedCode, setAppliedCode] = useState("");
+  const [redirecting, setRedirecting] = useState(false);
 
-  const shipping = subtotal > 0 && subtotal < 100 ? 9.9 : 0;
-  const total = Math.max(0, subtotal - discount) + shipping;
+  // Spedizione, imposte e sconti definitivi li calcola Shopify al checkout.
+  const total = subtotal;
 
   const applyCoupon = () => {
-    if (coupon.trim().toUpperCase() === "ARTE10") {
-      setDiscount(subtotal * 0.1);
-      toast.success("Coupon ARTE10 applicato: -10%");
-    } else {
-      setDiscount(0);
-      toast.error("Coupon non valido");
+    const code = coupon.trim().toUpperCase();
+    setAppliedCode(code);
+    if (code) toast.success(`Codice ${code} verrà applicato al checkout`);
+  };
+
+  const goToCheckout = async () => {
+    if (!isCheckoutConfigured) {
+      toast.error("Checkout momentaneamente non disponibile. Scrivici dalla pagina Contatti.");
+      console.error("[checkout] Imposta VITE_SHOPIFY_STORE_DOMAIN nelle variabili d'ambiente.");
+      return;
+    }
+    setRedirecting(true);
+    try {
+      const url = await createCheckoutUrl(items, appliedCode || coupon);
+      window.location.assign(url);
+    } catch (err) {
+      setRedirecting(false);
+      toast.error(err instanceof Error ? err.message : "Impossibile avviare il checkout. Riprova.");
     }
   };
 
@@ -103,15 +117,15 @@ function CartPage() {
 
           <dl className="mt-6 space-y-3 text-sm">
             <Row label="Subtotale" value={formatPrice(subtotal)} />
-            {discount > 0 && <Row label="Sconto" value={`- ${formatPrice(discount)}`} />}
-            <Row label="Spedizione" value={shipping === 0 ? "Gratuita" : formatPrice(shipping)} />
+            {appliedCode && <Row label="Codice sconto" value={appliedCode} />}
+            <Row label="Spedizione" value="Calcolata al checkout" />
             <div className="border-t border-border pt-3">
-              <Row label="Totale" value={formatPrice(total)} bold />
+              <Row label="Totale stimato" value={formatPrice(total)} bold />
             </div>
           </dl>
 
-          <Button variant="gold" size="xl" className="mt-6 w-full" onClick={() => toast.info("Checkout in arrivo: integrazione pagamenti in fase di attivazione.")}>
-            Procedi al checkout
+          <Button variant="gold" size="xl" className="mt-6 w-full" onClick={goToCheckout} disabled={redirecting}>
+            {redirecting ? "Reindirizzamento…" : "Procedi al checkout"}
           </Button>
           <p className="mt-3 text-center text-xs text-muted-foreground">Pagamenti protetti · Spedizione tracciata</p>
         </aside>

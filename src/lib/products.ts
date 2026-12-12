@@ -20,7 +20,6 @@ export const formatPrice = (p: number) => new Intl.NumberFormat('it-IT',{style:'
 export function artworkImage(file: string, _w = 800) { return file; }
 export const STYLES = ['Impressionism','Post-Impressionism','Baroque Art','Renaissance Art','Realism','Romanticism','Japanese Art Print'];
 export const COLORS = ['neutral','warm','cool'];
-export const artists = [...new Set(products.map(p => p.artist))];
 
 export const products: Product[] = [
   { slug:"a-bashi-bazouk", title:"A Bashi-Bazouk", artist:"", style:"Museum Collection", category:"Museum Collection", year:'', price:39.9, color:'neutral', file:'', imageUrl:"https://cdn.shopify.com/s/files/1/1044/1637/9214/files/DP-29211-001.jpg?v=1783682756", description:'', isNew:true, bestseller:false, variants:[{id:'60092152086862',title:"S — 30×40 cm",price:'39.90'},{id:'60092152480078',title:"M — 40×50 cm",price:'59.90'},{id:'60092152512846',title:"L — 60×90 cm",price:'89.90'}] },

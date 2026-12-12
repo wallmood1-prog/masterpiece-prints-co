@@ -11,9 +11,10 @@ import {
   getProduct,
   relatedProducts,
   artworkImage,
+  productImage,
+  sizeOptions,
   formatPrice,
-  SIZES,
-} from "@/lib/products";
+} from "@/lib/catalog";
 
 export const Route = createFileRoute("/opera/$slug")({
   loader: ({ params }) => {
@@ -32,8 +33,8 @@ export const Route = createFileRoute("/opera/$slug")({
         { property: "og:description", content: p.description },
         { property: "og:type", content: "product" },
         { property: "og:url", content: `/opera/${p.slug}` },
-        { property: "og:image", content: artworkImage(p.file, 1200) },
-        { property: "twitter:image", content: artworkImage(p.file, 1200) },
+        { property: "og:image", content: artworkImage(productImage(p), 1200) },
+        { property: "twitter:image", content: artworkImage(productImage(p), 1200) },
       ],
       links: [{ rel: "canonical", href: `/opera/${p.slug}` }],
       scripts: [
@@ -43,7 +44,7 @@ export const Route = createFileRoute("/opera/$slug")({
             "@context": "https://schema.org",
             "@type": "Product",
             name: `${p.title} — Riproduzione su tela`,
-            image: artworkImage(p.file, 1200),
+            image: artworkImage(productImage(p), 1200),
             description: p.description,
             brand: { "@type": "Brand", name: "Gallerivm" },
             offers: {
@@ -51,11 +52,6 @@ export const Route = createFileRoute("/opera/$slug")({
               priceCurrency: "EUR",
               price: p.price,
               availability: "https://schema.org/InStock",
-            },
-            aggregateRating: {
-              "@type": "AggregateRating",
-              ratingValue: "4.9",
-              reviewCount: "128",
             },
           }),
         },
@@ -91,12 +87,13 @@ const faqs = [
 function ProductPage() {
   const { product } = Route.useLoaderData();
   const { addItem } = useCart();
-  const [sizeIdx, setSizeIdx] = useState(1);
+  const options = sizeOptions(product);
+  const [sizeIdx, setSizeIdx] = useState(Math.min(1, options.length - 1));
   const [qty, setQty] = useState(1);
   const [openFaq, setOpenFaq] = useState<number | null>(0);
 
-  const size = SIZES[sizeIdx];
-  const price = Math.round(product.price * size.factor);
+  const size = options[sizeIdx] ?? options[0];
+  const price = size.price;
   const related = relatedProducts(product);
 
   const handleAdd = () => {
@@ -105,8 +102,9 @@ function ProductPage() {
         slug: product.slug,
         title: product.title,
         artist: product.artist,
-        file: product.file,
+        file: productImage(product),
         size: size.label,
+        variantId: size.variantId,
         price,
       },
       qty,
@@ -127,7 +125,7 @@ function ProductPage() {
         <div>
           <div className="overflow-hidden bg-secondary">
             <img
-              src={artworkImage(product.file, 1000)}
+              src={artworkImage(productImage(product), 1000)}
               alt={`${product.title} di ${product.artist} — riproduzione su tela`}
               className="h-full w-full object-cover"
             />
@@ -136,7 +134,7 @@ function ProductPage() {
             {[800, 900, 1000].map((w, k) => (
               <div key={k} className="aspect-square overflow-hidden bg-secondary">
                 <img
-                  src={artworkImage(product.file, 400)}
+                  src={artworkImage(productImage(product), 400)}
                   alt={`${product.title} dettaglio ${k + 1}`}
                   loading="lazy"
                   className="h-full w-full object-cover"
@@ -151,7 +149,7 @@ function ProductPage() {
         <div>
           <p className="text-sm uppercase tracking-[0.2em] text-gold">{product.style}</p>
           <h1 className="mt-2 font-display text-4xl">{product.title}</h1>
-          <p className="mt-1 text-lg text-muted-foreground">{product.artist}, {product.year}</p>
+          <p className="mt-1 text-lg text-muted-foreground">{[product.artist, product.year].filter(Boolean).join(", ")}</p>
           <p className="mt-6 leading-relaxed text-foreground/80">{product.description}</p>
 
           <p className="mt-8 font-display text-3xl">{formatPrice(price)}</p>
@@ -159,8 +157,8 @@ function ProductPage() {
           {/* Misure */}
           <div className="mt-8">
             <h3 className="mb-3 text-sm font-semibold uppercase tracking-wider">Misure disponibili</h3>
-            <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
-              {SIZES.map((s, idx) => (
+            <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
+              {options.map((s, idx) => (
                 <button
                   key={s.label}
                   onClick={() => setSizeIdx(idx)}

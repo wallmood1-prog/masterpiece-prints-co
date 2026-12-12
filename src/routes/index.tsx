@@ -13,7 +13,7 @@ import { Reveal } from "@/components/site/Reveal";
 import { ProductCard } from "@/components/site/ProductCard";
 import { Newsletter } from "@/components/site/Newsletter";
 import { Reviews } from "@/components/site/Reviews";
-import { categories, products, artworkImage } from "@/lib/products";
+import { categories, products, artworkImage, productImage } from "@/lib/catalog";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -107,7 +107,7 @@ function Index() {
                 >
                   {cover && (
                     <img
-                      src={artworkImage(cover.file, 600)}
+                      src={artworkImage(productImage(cover), 600)}
                       alt={c.name}
                       loading="lazy"
                       className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"

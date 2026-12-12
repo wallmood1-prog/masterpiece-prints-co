@@ -10,7 +10,7 @@ import {
   STYLES,
   COLORS,
   formatPrice,
-} from "@/lib/products";
+} from "@/lib/catalog";
 
 type ShopSearch = { categoria?: string };
 

@@ -14,6 +14,8 @@ export type CartItem = {
   artist: string;
   file: string;
   size: string;
+  /** ID variante Shopify (numerico) usato dal checkout. */
+  variantId?: string;
   price: number;
   qty: number;
 };
