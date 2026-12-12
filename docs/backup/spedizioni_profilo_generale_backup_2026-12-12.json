@@ -1,0 +1,1043 @@
+[
+  {
+    "id": "gid://shopify/DeliveryProfile/151943283025",
+    "name": "Profilo generale",
+    "default": true,
+    "profileLocationGroups": [
+      {
+        "locationGroup": {
+          "id": "gid://shopify/DeliveryLocationGroup/154441122129"
+        },
+        "locationGroupZones": {
+          "nodes": [
+            {
+              "zone": {
+                "id": "gid://shopify/DeliveryZone/755151372625",
+                "name": "Italia",
+                "countries": [
+                  {
+                    "code": {
+                      "countryCode": "IT"
+                    }
+                  }
+                ]
+              },
+              "methodDefinitions": {
+                "nodes": [
+                  {
+                    "id": "gid://shopify/DeliveryMethodDefinition/1566696079697",
+                    "name": "Spedizione tracciata",
+                    "active": true,
+                    "rateProvider": {
+                      "id": "gid://shopify/DeliveryRateDefinition/1504486228305",
+                      "price": {
+                        "amount": "9.9",
+                        "currencyCode": "EUR"
+                      }
+                    },
+                    "methodConditions": [
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618622845265?operator=greater_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "GREATER_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 0,
+                          "unit": "KILOGRAMS"
+                        }
+                      },
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618622845265?operator=less_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "LESS_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 0.09,
+                          "unit": "KILOGRAMS"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "gid://shopify/DeliveryMethodDefinition/1566696112465",
+                    "name": "Spedizione tracciata",
+                    "active": true,
+                    "rateProvider": {
+                      "id": "gid://shopify/DeliveryRateDefinition/1504486261073",
+                      "price": {
+                        "amount": "10.9",
+                        "currencyCode": "EUR"
+                      }
+                    },
+                    "methodConditions": [
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618622878033?operator=greater_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "GREATER_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 0.0901,
+                          "unit": "KILOGRAMS"
+                        }
+                      },
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618622878033?operator=less_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "LESS_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 0.56,
+                          "unit": "KILOGRAMS"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "gid://shopify/DeliveryMethodDefinition/1566696145233",
+                    "name": "Spedizione tracciata",
+                    "active": true,
+                    "rateProvider": {
+                      "id": "gid://shopify/DeliveryRateDefinition/1504486293841",
+                      "price": {
+                        "amount": "21.9",
+                        "currencyCode": "EUR"
+                      }
+                    },
+                    "methodConditions": [
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618622910801?operator=greater_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "GREATER_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 0.5601,
+                          "unit": "KILOGRAMS"
+                        }
+                      },
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618622910801?operator=less_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "LESS_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 1.1,
+                          "unit": "KILOGRAMS"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "gid://shopify/DeliveryMethodDefinition/1566696178001",
+                    "name": "Spedizione tracciata",
+                    "active": true,
+                    "rateProvider": {
+                      "id": "gid://shopify/DeliveryRateDefinition/1504486326609",
+                      "price": {
+                        "amount": "23.9",
+                        "currencyCode": "EUR"
+                      }
+                    },
+                    "methodConditions": [
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618622943569?operator=greater_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "GREATER_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 1.1001,
+                          "unit": "KILOGRAMS"
+                        }
+                      },
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618622943569?operator=less_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "LESS_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 3.2,
+                          "unit": "KILOGRAMS"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "gid://shopify/DeliveryMethodDefinition/1566696210769",
+                    "name": "Spedizione tracciata",
+                    "active": true,
+                    "rateProvider": {
+                      "id": "gid://shopify/DeliveryRateDefinition/1504486359377",
+                      "price": {
+                        "amount": "34.9",
+                        "currencyCode": "EUR"
+                      }
+                    },
+                    "methodConditions": [
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618622976337?operator=greater_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "GREATER_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 3.2001,
+                          "unit": "KILOGRAMS"
+                        }
+                      },
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618622976337?operator=less_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "LESS_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 6,
+                          "unit": "KILOGRAMS"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "gid://shopify/DeliveryMethodDefinition/1566696243537",
+                    "name": "Spedizione tracciata",
+                    "active": true,
+                    "rateProvider": {
+                      "id": "gid://shopify/DeliveryRateDefinition/1504486392145",
+                      "price": {
+                        "amount": "49.9",
+                        "currencyCode": "EUR"
+                      }
+                    },
+                    "methodConditions": [
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623009105?operator=greater_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "GREATER_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 6.0001,
+                          "unit": "KILOGRAMS"
+                        }
+                      },
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623009105?operator=less_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "LESS_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 100,
+                          "unit": "KILOGRAMS"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "zone": {
+                "id": "gid://shopify/DeliveryZone/755386089809",
+                "name": "Regno Unito",
+                "countries": [
+                  {
+                    "code": {
+                      "countryCode": "GB"
+                    }
+                  }
+                ]
+              },
+              "methodDefinitions": {
+                "nodes": [
+                  {
+                    "id": "gid://shopify/DeliveryMethodDefinition/1566696505681",
+                    "name": "Spedizione tracciata",
+                    "active": true,
+                    "rateProvider": {
+                      "id": "gid://shopify/DeliveryRateDefinition/1504486654289",
+                      "price": {
+                        "amount": "7.9",
+                        "currencyCode": "EUR"
+                      }
+                    },
+                    "methodConditions": [
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623271249?operator=greater_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "GREATER_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 0,
+                          "unit": "KILOGRAMS"
+                        }
+                      },
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623271249?operator=less_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "LESS_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 0.56,
+                          "unit": "KILOGRAMS"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "gid://shopify/DeliveryMethodDefinition/1566696538449",
+                    "name": "Spedizione tracciata",
+                    "active": true,
+                    "rateProvider": {
+                      "id": "gid://shopify/DeliveryRateDefinition/1504486687057",
+                      "price": {
+                        "amount": "14.9",
+                        "currencyCode": "EUR"
+                      }
+                    },
+                    "methodConditions": [
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623304017?operator=greater_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "GREATER_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 0.5601,
+                          "unit": "KILOGRAMS"
+                        }
+                      },
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623304017?operator=less_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "LESS_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 1.1,
+                          "unit": "KILOGRAMS"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "gid://shopify/DeliveryMethodDefinition/1566696571217",
+                    "name": "Spedizione tracciata",
+                    "active": true,
+                    "rateProvider": {
+                      "id": "gid://shopify/DeliveryRateDefinition/1504486719825",
+                      "price": {
+                        "amount": "16.9",
+                        "currencyCode": "EUR"
+                      }
+                    },
+                    "methodConditions": [
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623336785?operator=greater_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "GREATER_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 1.1001,
+                          "unit": "KILOGRAMS"
+                        }
+                      },
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623336785?operator=less_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "LESS_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 3.2,
+                          "unit": "KILOGRAMS"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "gid://shopify/DeliveryMethodDefinition/1566696603985",
+                    "name": "Spedizione tracciata",
+                    "active": true,
+                    "rateProvider": {
+                      "id": "gid://shopify/DeliveryRateDefinition/1504486752593",
+                      "price": {
+                        "amount": "24.9",
+                        "currencyCode": "EUR"
+                      }
+                    },
+                    "methodConditions": [
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623369553?operator=greater_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "GREATER_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 3.2001,
+                          "unit": "KILOGRAMS"
+                        }
+                      },
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623369553?operator=less_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "LESS_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 6,
+                          "unit": "KILOGRAMS"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "gid://shopify/DeliveryMethodDefinition/1566696636753",
+                    "name": "Spedizione tracciata",
+                    "active": true,
+                    "rateProvider": {
+                      "id": "gid://shopify/DeliveryRateDefinition/1504486785361",
+                      "price": {
+                        "amount": "34.9",
+                        "currencyCode": "EUR"
+                      }
+                    },
+                    "methodConditions": [
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623402321?operator=greater_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "GREATER_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 6.0001,
+                          "unit": "KILOGRAMS"
+                        }
+                      },
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623402321?operator=less_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "LESS_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 100,
+                          "unit": "KILOGRAMS"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "zone": {
+                "id": "gid://shopify/DeliveryZone/755386057041",
+                "name": "Stati Uniti",
+                "countries": [
+                  {
+                    "code": {
+                      "countryCode": "US"
+                    }
+                  }
+                ]
+              },
+              "methodDefinitions": {
+                "nodes": [
+                  {
+                    "id": "gid://shopify/DeliveryMethodDefinition/1566696669521",
+                    "name": "Spedizione tracciata",
+                    "active": true,
+                    "rateProvider": {
+                      "id": "gid://shopify/DeliveryRateDefinition/1504486818129",
+                      "price": {
+                        "amount": "5.9",
+                        "currencyCode": "EUR"
+                      }
+                    },
+                    "methodConditions": [
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623435089?operator=greater_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "GREATER_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 0,
+                          "unit": "KILOGRAMS"
+                        }
+                      },
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623435089?operator=less_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "LESS_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 0.09,
+                          "unit": "KILOGRAMS"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "gid://shopify/DeliveryMethodDefinition/1566696702289",
+                    "name": "Spedizione tracciata",
+                    "active": true,
+                    "rateProvider": {
+                      "id": "gid://shopify/DeliveryRateDefinition/1504486850897",
+                      "price": {
+                        "amount": "9.9",
+                        "currencyCode": "EUR"
+                      }
+                    },
+                    "methodConditions": [
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623467857?operator=greater_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "GREATER_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 0.0901,
+                          "unit": "KILOGRAMS"
+                        }
+                      },
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623467857?operator=less_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "LESS_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 0.2,
+                          "unit": "KILOGRAMS"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "gid://shopify/DeliveryMethodDefinition/1566696735057",
+                    "name": "Spedizione tracciata",
+                    "active": true,
+                    "rateProvider": {
+                      "id": "gid://shopify/DeliveryRateDefinition/1504486883665",
+                      "price": {
+                        "amount": "14.9",
+                        "currencyCode": "EUR"
+                      }
+                    },
+                    "methodConditions": [
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623500625?operator=greater_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "GREATER_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 0.2001,
+                          "unit": "KILOGRAMS"
+                        }
+                      },
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623500625?operator=less_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "LESS_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 0.56,
+                          "unit": "KILOGRAMS"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "gid://shopify/DeliveryMethodDefinition/1566696767825",
+                    "name": "Spedizione tracciata",
+                    "active": true,
+                    "rateProvider": {
+                      "id": "gid://shopify/DeliveryRateDefinition/1504486916433",
+                      "price": {
+                        "amount": "22.9",
+                        "currencyCode": "EUR"
+                      }
+                    },
+                    "methodConditions": [
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623533393?operator=greater_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "GREATER_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 0.5601,
+                          "unit": "KILOGRAMS"
+                        }
+                      },
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623533393?operator=less_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "LESS_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 1.1,
+                          "unit": "KILOGRAMS"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "gid://shopify/DeliveryMethodDefinition/1566696800593",
+                    "name": "Spedizione tracciata",
+                    "active": true,
+                    "rateProvider": {
+                      "id": "gid://shopify/DeliveryRateDefinition/1504486949201",
+                      "price": {
+                        "amount": "19.9",
+                        "currencyCode": "EUR"
+                      }
+                    },
+                    "methodConditions": [
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623566161?operator=greater_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "GREATER_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 1.1001,
+                          "unit": "KILOGRAMS"
+                        }
+                      },
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623566161?operator=less_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "LESS_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 2,
+                          "unit": "KILOGRAMS"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "gid://shopify/DeliveryMethodDefinition/1566696833361",
+                    "name": "Spedizione tracciata",
+                    "active": true,
+                    "rateProvider": {
+                      "id": "gid://shopify/DeliveryRateDefinition/1504486981969",
+                      "price": {
+                        "amount": "30.9",
+                        "currencyCode": "EUR"
+                      }
+                    },
+                    "methodConditions": [
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623598929?operator=greater_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "GREATER_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 2.0001,
+                          "unit": "KILOGRAMS"
+                        }
+                      },
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623598929?operator=less_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "LESS_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 3.2,
+                          "unit": "KILOGRAMS"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "gid://shopify/DeliveryMethodDefinition/1566696866129",
+                    "name": "Spedizione tracciata",
+                    "active": true,
+                    "rateProvider": {
+                      "id": "gid://shopify/DeliveryRateDefinition/1504487014737",
+                      "price": {
+                        "amount": "44.9",
+                        "currencyCode": "EUR"
+                      }
+                    },
+                    "methodConditions": [
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623631697?operator=greater_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "GREATER_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 3.2001,
+                          "unit": "KILOGRAMS"
+                        }
+                      },
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623631697?operator=less_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "LESS_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 6,
+                          "unit": "KILOGRAMS"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "gid://shopify/DeliveryMethodDefinition/1566696898897",
+                    "name": "Spedizione tracciata",
+                    "active": true,
+                    "rateProvider": {
+                      "id": "gid://shopify/DeliveryRateDefinition/1504487047505",
+                      "price": {
+                        "amount": "59.9",
+                        "currencyCode": "EUR"
+                      }
+                    },
+                    "methodConditions": [
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623664465?operator=greater_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "GREATER_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 6.0001,
+                          "unit": "KILOGRAMS"
+                        }
+                      },
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623664465?operator=less_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "LESS_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 100,
+                          "unit": "KILOGRAMS"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "zone": {
+                "id": "gid://shopify/DeliveryZone/755386122577",
+                "name": "Unione Europea",
+                "countries": [
+                  {
+                    "code": {
+                      "countryCode": "AT"
+                    }
+                  },
+                  {
+                    "code": {
+                      "countryCode": "BE"
+                    }
+                  },
+                  {
+                    "code": {
+                      "countryCode": "BG"
+                    }
+                  },
+                  {
+                    "code": {
+                      "countryCode": "CY"
+                    }
+                  },
+                  {
+                    "code": {
+                      "countryCode": "CZ"
+                    }
+                  },
+                  {
+                    "code": {
+                      "countryCode": "DE"
+                    }
+                  },
+                  {
+                    "code": {
+                      "countryCode": "DK"
+                    }
+                  },
+                  {
+                    "code": {
+                      "countryCode": "EE"
+                    }
+                  },
+                  {
+                    "code": {
+                      "countryCode": "ES"
+                    }
+                  },
+                  {
+                    "code": {
+                      "countryCode": "FI"
+                    }
+                  },
+                  {
+                    "code": {
+                      "countryCode": "FR"
+                    }
+                  },
+                  {
+                    "code": {
+                      "countryCode": "GR"
+                    }
+                  },
+                  {
+                    "code": {
+                      "countryCode": "HR"
+                    }
+                  },
+                  {
+                    "code": {
+                      "countryCode": "HU"
+                    }
+                  },
+                  {
+                    "code": {
+                      "countryCode": "IE"
+                    }
+                  },
+                  {
+                    "code": {
+                      "countryCode": "LT"
+                    }
+                  },
+                  {
+                    "code": {
+                      "countryCode": "LU"
+                    }
+                  },
+                  {
+                    "code": {
+                      "countryCode": "LV"
+                    }
+                  },
+                  {
+                    "code": {
+                      "countryCode": "MT"
+                    }
+                  },
+                  {
+                    "code": {
+                      "countryCode": "NL"
+                    }
+                  },
+                  {
+                    "code": {
+                      "countryCode": "PL"
+                    }
+                  },
+                  {
+                    "code": {
+                      "countryCode": "PT"
+                    }
+                  },
+                  {
+                    "code": {
+                      "countryCode": "RO"
+                    }
+                  },
+                  {
+                    "code": {
+                      "countryCode": "SE"
+                    }
+                  },
+                  {
+                    "code": {
+                      "countryCode": "SI"
+                    }
+                  },
+                  {
+                    "code": {
+                      "countryCode": "SK"
+                    }
+                  }
+                ]
+              },
+              "methodDefinitions": {
+                "nodes": [
+                  {
+                    "id": "gid://shopify/DeliveryMethodDefinition/1566696276305",
+                    "name": "Spedizione tracciata",
+                    "active": true,
+                    "rateProvider": {
+                      "id": "gid://shopify/DeliveryRateDefinition/1504486424913",
+                      "price": {
+                        "amount": "7.9",
+                        "currencyCode": "EUR"
+                      }
+                    },
+                    "methodConditions": [
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623041873?operator=greater_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "GREATER_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 0,
+                          "unit": "KILOGRAMS"
+                        }
+                      },
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623041873?operator=less_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "LESS_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 0.09,
+                          "unit": "KILOGRAMS"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "gid://shopify/DeliveryMethodDefinition/1566696309073",
+                    "name": "Spedizione tracciata",
+                    "active": true,
+                    "rateProvider": {
+                      "id": "gid://shopify/DeliveryRateDefinition/1504486457681",
+                      "price": {
+                        "amount": "8.9",
+                        "currencyCode": "EUR"
+                      }
+                    },
+                    "methodConditions": [
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623074641?operator=greater_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "GREATER_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 0.0901,
+                          "unit": "KILOGRAMS"
+                        }
+                      },
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623074641?operator=less_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "LESS_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 0.2,
+                          "unit": "KILOGRAMS"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "gid://shopify/DeliveryMethodDefinition/1566696341841",
+                    "name": "Spedizione tracciata",
+                    "active": true,
+                    "rateProvider": {
+                      "id": "gid://shopify/DeliveryRateDefinition/1504486490449",
+                      "price": {
+                        "amount": "9.9",
+                        "currencyCode": "EUR"
+                      }
+                    },
+                    "methodConditions": [
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623107409?operator=greater_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "GREATER_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 0.2001,
+                          "unit": "KILOGRAMS"
+                        }
+                      },
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623107409?operator=less_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "LESS_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 0.56,
+                          "unit": "KILOGRAMS"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "gid://shopify/DeliveryMethodDefinition/1566696374609",
+                    "name": "Spedizione tracciata",
+                    "active": true,
+                    "rateProvider": {
+                      "id": "gid://shopify/DeliveryRateDefinition/1504486523217",
+                      "price": {
+                        "amount": "22.9",
+                        "currencyCode": "EUR"
+                      }
+                    },
+                    "methodConditions": [
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623140177?operator=greater_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "GREATER_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 0.5601,
+                          "unit": "KILOGRAMS"
+                        }
+                      },
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623140177?operator=less_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "LESS_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 1.1,
+                          "unit": "KILOGRAMS"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "gid://shopify/DeliveryMethodDefinition/1566696407377",
+                    "name": "Spedizione tracciata",
+                    "active": true,
+                    "rateProvider": {
+                      "id": "gid://shopify/DeliveryRateDefinition/1504486555985",
+                      "price": {
+                        "amount": "27.9",
+                        "currencyCode": "EUR"
+                      }
+                    },
+                    "methodConditions": [
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623172945?operator=greater_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "GREATER_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 1.1001,
+                          "unit": "KILOGRAMS"
+                        }
+                      },
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623172945?operator=less_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "LESS_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 3.2,
+                          "unit": "KILOGRAMS"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "gid://shopify/DeliveryMethodDefinition/1566696440145",
+                    "name": "Spedizione tracciata",
+                    "active": true,
+                    "rateProvider": {
+                      "id": "gid://shopify/DeliveryRateDefinition/1504486588753",
+                      "price": {
+                        "amount": "39.9",
+                        "currencyCode": "EUR"
+                      }
+                    },
+                    "methodConditions": [
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623205713?operator=greater_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "GREATER_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 3.2001,
+                          "unit": "KILOGRAMS"
+                        }
+                      },
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623205713?operator=less_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "LESS_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 6,
+                          "unit": "KILOGRAMS"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "gid://shopify/DeliveryMethodDefinition/1566696472913",
+                    "name": "Spedizione tracciata",
+                    "active": true,
+                    "rateProvider": {
+                      "id": "gid://shopify/DeliveryRateDefinition/1504486621521",
+                      "price": {
+                        "amount": "54.9",
+                        "currencyCode": "EUR"
+                      }
+                    },
+                    "methodConditions": [
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623238481?operator=greater_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "GREATER_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 6.0001,
+                          "unit": "KILOGRAMS"
+                        }
+                      },
+                      {
+                        "id": "gid://shopify/DeliveryCondition/618623238481?operator=less_than_or_equal_to",
+                        "field": "TOTAL_WEIGHT",
+                        "operator": "LESS_THAN_OR_EQUAL_TO",
+                        "conditionCriteria": {
+                          "value": 100,
+                          "unit": "KILOGRAMS"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+]
